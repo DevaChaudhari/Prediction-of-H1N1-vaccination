@@ -7,3 +7,9 @@ Logistic Regression is a supervised learning algorithm. This project is based on
 Dataset Link:-
 
 https://raw.githubusercontent.com/Premalatha-success/Datasets/main/h1n1_vaccine_prediction.csv
+
+## Architecture
+
+![Prediction of H1N1 Vaccination architecture](docs/architecture.png)
+
+Logistic regression that predicts who takes the H1N1 vaccine, with a decile-based decision threshold.
